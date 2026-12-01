@@ -14,9 +14,10 @@ Two-time founder with an engineering base, now running the full product loop on 
 ## Experience
 
 ### Triveni — Founder & Product Lead | May 2025 to Present
-- Deprioritized AI Notes after SQL cohort and funnel analysis and shifted to teacher-led quizzes; Mixpanel D1 retention was 15% in an earlier period and 28% in a later period.
-- Built a teacher-led content model with 32 active creators; 19 created content again at least 8 weeks after their first record; reached 259 peak WAU.
-- Ran early Rs 10/20 gated quizzes and later Rs 399/599 CET courses; reached 22 paying customers and Rs 7,744 gross across both.
+- Lifted Mixpanel next-day quiz completion from 15% to 28% after the switch to teacher-led tournaments.
+- Deprioritized AI Notes after interviews and SQL showed repeat users favoured quizzes; cut the first-quiz path from 6 to 2 steps.
+- Built a teacher-led content model with 32 active creator accounts; 19 created content again at least 8 weeks after their first quiz.
+- Ran early Rs 10/20 paid quizzes and later Rs 399/599 CET courses; reached 22 paying customers and Rs 7,744 gross across these offers.
 - Built an Agno pipeline that turns PDFs into notes and quizzes, with an LLM-as-judge check that regenerates outputs failing accuracy rules.
 
 ### Isha Foundation — Product Engineer (Product & UX) | Jun 2024 to Mar 2025
