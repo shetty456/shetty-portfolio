@@ -7,8 +7,8 @@ import { TrendingUp, Users, FlaskConical, Zap } from 'lucide-react'
 const impacts = [
   {
     icon: TrendingUp,
-    title: 'Retention Improvement',
-    description: 'After a SQL-led pivot to teacher-led quizzes at Triveni, Mixpanel D1 retention was 15% in an earlier period and 28% in a later period.',
+    title: 'Next-day quiz completion',
+    description: 'At Triveni, Mixpanel next-day quiz completion rose from 15% to 28% after the switch to teacher-led tournaments.',
     metric: '15% → 28%',
     color: 'blue',
   },
@@ -22,7 +22,7 @@ const impacts = [
   {
     icon: FlaskConical,
     title: 'Teacher-led growth',
-    description: 'Built a teacher-led model with 32 active creators; 19 created content again at least 8 weeks later. Triveni reached 259 peak WAU.',
+    description: 'Built a teacher-led model with 32 active creator accounts; 19 created content again at least 8 weeks after their first quiz. Triveni reached 259 peak WAU.',
     metric: '259 WAU Peak',
     color: 'violet',
   },
