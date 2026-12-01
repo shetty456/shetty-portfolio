@@ -47,3 +47,34 @@ body {
 .chat-markdown strong { font-weight: 700; color: #0F172A; }
 .chat-markdown p { margin: 0.25rem 0; }
 .chat-markdown h3 { font-size: 0.875rem; font-weight: 700; margin: 0.5rem 0 0.25rem; }
+
+.triveni-prose {
+  color: #334155;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.triveni-prose > * + * { margin-top: 1.25rem; }
+.triveni-prose > :first-child { margin-top: 0; }
+.triveni-prose h1 { color: #0f172a; font-size: clamp(1.875rem, 4vw, 2.25rem); font-weight: 700; line-height: 1.25; margin-bottom: 0.5rem; }
+.triveni-intro > p:first-of-type { color: #94a3b8; font-size: 0.875rem; }
+.triveni-quote { color: #1d4ed8; font-weight: 600; }
+.triveni-prose h3 { color: #0f172a; font-size: 1rem; font-weight: 700; margin-top: 1.75rem; }
+.triveni-prose strong { color: #0f172a; font-weight: 700; }
+.triveni-hook-highlight { color: #1d4ed8; font-weight: 700; }
+.triveni-prose em { color: #64748b; }
+.triveni-prose ul, .triveni-prose ol { padding-left: 1.5rem; }
+.triveni-prose ul { list-style: disc; }
+.triveni-prose ol { list-style: decimal; }
+.triveni-prose li + li { margin-top: 0.5rem; }
+.triveni-prose blockquote { border-left: 4px solid #f59e0b; background: #fffbeb; padding: 1.25rem 1.5rem; border-radius: 0 0.75rem 0.75rem 0; color: #1e293b; }
+.triveni-prose blockquote > * + * { margin-top: 0.75rem; }
+.triveni-prose code:not(pre code) { background: #f1f5f9; border-radius: 0.25rem; padding: 0.1rem 0.3rem; font-size: 0.88em; }
+.triveni-prose img { display: block; max-width: 100%; height: auto; }
+.triveni-prose img[src$=".svg"] { width: 100%; border: 1px solid #e2e8f0; border-radius: 1rem; padding: 0.75rem; background: white; }
+.triveni-table-scroll { max-width: 100%; overflow-x: auto; border: 1px solid #e2e8f0; border-radius: 0.75rem; }
+.triveni-prose table { width: 100%; min-width: 550px; border-collapse: collapse; font-size: 0.875rem; line-height: 1.5; }
+.triveni-prose th, .triveni-prose td { padding: 0.75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #e2e8f0; }
+.triveni-prose th, .triveni-prose tr:first-child td { color: #0f172a; font-weight: 600; background: #f8fafc; }
+.triveni-prose tr:last-child td { border-bottom: 0; }

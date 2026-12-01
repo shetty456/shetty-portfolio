@@ -1,0 +1,85 @@
+.triveni-page { min-height:100vh; background:#fff; color:#0f172a; }
+.triveni-document { width:min(100% - 48px, 720px); margin-inline:auto; padding:112px 0 90px; }
+.triveni-back { display:inline-flex; align-items:center; gap:7px; min-height:44px; color:#64748b; font-size:14px; text-decoration:none; }
+.triveni-back:hover { color:#2563eb; }
+.triveni-opening { margin-top:26px; }
+.triveni-prose { color:#334155; font-size:15px; line-height:1.625; overflow-wrap:break-word; }
+.triveni-prose > * + * { margin-top:16px; }
+.triveni-prose > :first-child { margin-top:0; }
+.triveni-prose h1 { margin:0 0 9px; color:#0f172a; font-size:clamp(30px,4vw,36px); line-height:1.25; font-weight:700; letter-spacing:-.035em; }
+.triveni-nowrap { white-space:nowrap; }
+.triveni-intro > p:first-of-type { color:#64748b; font-size:14px; }
+.triveni-deck { margin-top:25px; color:#475569; font-size:15px; line-height:1.625; }
+.triveni-summary { margin-top:28px; }
+.triveni-summary > p { color:#334155; font-size:15px; line-height:1.625; }
+.triveni-summary > p strong { color:#1d4ed8; }
+.triveni-prose.triveni-summary blockquote { width:100%; margin:25px 0; padding:24px 28px; border:1px solid #bfdbfe; border-radius:14px; background:#eff6ff; text-align:center; box-shadow:0 10px 28px -24px #1d4ed8; }
+.triveni-summary blockquote p { color:#1e3a8a; font-size:20px; line-height:1.5; font-weight:600; letter-spacing:-.015em; }
+.triveni-summary blockquote .triveni-student-quote { color:#1e3a8a; }
+.triveni-prose strong { color:#0f172a; font-weight:700; }
+.triveni-student-quote { color:#1d4ed8; font-weight:650; }
+.triveni-prose em { color:#64748b; }
+.triveni-prose h3 { margin:28px 0 12px; color:#0f172a; font-size:18px; line-height:1.35; font-weight:700; }
+.triveni-prose ul,.triveni-prose ol { padding-left:24px; }
+.triveni-prose ul { list-style:disc; }
+.triveni-prose ol { list-style:decimal; }
+.triveni-prose li + li { margin-top:9px; }
+.triveni-prose blockquote { margin:25px 0; padding:20px 22px; border-left:3px solid #d97706; border-radius:0 10px 10px 0; background:#fffbeb; color:#78350f; }
+.triveni-prose blockquote > * + * { margin-top:12px; }
+.triveni-prose blockquote strong { color:#92400e; }
+.triveni-prose code:not(pre code) { padding:2px 4px; border-radius:4px; background:#f1f5f9; font-size:.9em; }
+.triveni-prose img { display:block; width:100%; max-width:100%; height:auto; margin:24px auto 8px; }
+.triveni-prose img[src$='.svg'] { padding:12px; border:1px solid #e2e8f0; border-radius:12px; background:#fff; }
+.triveni-prose img + em { display:block; font-size:13px; line-height:1.5; }
+.triveni-table-scroll { width:100%; max-width:100%; overflow-x:auto; border:1px solid #e2e8f0; border-radius:9px; }
+.triveni-prose table { width:100%; min-width:520px; border-collapse:collapse; font-size:14px; line-height:1.5; }
+.triveni-prose th,.triveni-prose td { padding:11px 12px; border-bottom:1px solid #e2e8f0; text-align:left; vertical-align:top; }
+.triveni-prose th,.triveni-prose tr:first-child td { background:#f8fafc; color:#334155; font-weight:700; }
+.triveni-prose tr:last-child td { border-bottom:0; }
+.triveni-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:28px; border-top:1px solid #dbeafe; border-bottom:1px solid #dbeafe; }
+.triveni-metrics > div { padding:20px 13px 20px 0; }
+.triveni-metrics > div + div { padding-left:17px; border-left:1px solid #e2e8f0; }
+.triveni-metrics strong { display:block; margin-bottom:7px; color:#1d4ed8; font-size:21px; line-height:1.1; font-weight:750; letter-spacing:-.035em; }
+.triveni-metrics span { display:block; color:#64748b; font-size:12px; line-height:1.5; }
+.triveni-section { margin-top:48px; padding-top:40px; border-top:1px solid #f1f5f9; scroll-margin-top:90px; }
+.triveni-section h2 { margin-bottom:20px; color:#0f172a; font-size:20px; line-height:1.3; letter-spacing:-.02em; font-weight:700; }
+.triveni-section > .triveni-prose + .triveni-prose,.triveni-media-row + .triveni-prose { margin-top:16px; }
+.triveni-section .triveni-prose > p:first-child > strong { color:#1d4ed8; }
+.triveni-decision .triveni-prose > p:first-child > strong { color:#6d28d9; }
+.triveni-result .triveni-prose > p:first-child > strong,.triveni-revenue .triveni-prose > p:first-child > strong { color:#047857; }
+.triveni-signal h2 { border-left:3px solid #3b82f6; padding-left:14px; }
+.triveni-decision h2 { border-left:3px solid #8b5cf6; padding-left:14px; }
+.triveni-result h2,.triveni-revenue h2 { border-left:3px solid #10b981; padding-left:14px; }
+.triveni-media-row { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.8fr); align-items:start; gap:32px; }
+.triveni-screen { width:min(100%,274px); margin:0 auto; }
+.triveni-screen > a { display:block; overflow:hidden; border:3px solid #cbd5e1; border-radius:15px; background:#f8fafc; box-shadow:0 10px 30px -22px #475569; }
+.triveni-screen img { display:block; width:100%; height:auto; }
+.triveni-screen figcaption { margin-top:11px; color:#64748b; font-size:13px; line-height:1.5; }
+.triveni-screen figcaption a { margin-left:4px; color:#2563eb; text-decoration:underline; text-underline-offset:2px; }
+.triveni-queries { display:grid; gap:12px; margin-top:25px; }
+.triveni-query { min-width:0; overflow:hidden; border:1px solid #e2e8f0; border-radius:10px; }
+.triveni-query summary { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:17px 18px; cursor:pointer; list-style:none; color:#0f172a; font-size:15px; font-weight:700; }
+.triveni-query summary::-webkit-details-marker { display:none; }
+.triveni-query-body { min-width:0; padding:18px; border-top:1px solid #e2e8f0; }
+.triveni-query-body pre { max-width:100%; overflow:auto; margin:20px 0; padding:18px; border-radius:9px; background:#1e1e1e; color:#d4d4d4; font-size:12px; line-height:1.6; }
+.triveni-end { margin-top:52px; }
+@media(max-width:700px) {
+  .triveni-document { width:min(100% - 48px,720px); padding-top:96px; }
+  .triveni-opening { margin-top:20px; }
+  .triveni-prose { font-size:15px; line-height:1.625; }
+  .triveni-deck { margin-top:20px; font-size:15px; }
+  .triveni-summary > p { font-size:15px; }
+  .triveni-prose.triveni-summary blockquote { margin:22px 0; padding:20px; }
+  .triveni-summary blockquote p { font-size:17px; }
+  .triveni-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .triveni-metrics > div { padding:15px 11px 15px 0; }
+  .triveni-metrics > div:nth-child(3) { border-left:0; padding-left:0; border-top:1px solid #e2e8f0; }
+  .triveni-metrics > div:nth-child(4) { border-top:1px solid #e2e8f0; }
+  .triveni-metrics strong { font-size:20px; }
+  .triveni-metrics span { font-size:12px; }
+  .triveni-section { margin-top:48px; padding-top:40px; }
+  .triveni-section h2 { font-size:20px; }
+  .triveni-media-row { grid-template-columns:1fr; gap:25px; }
+  .triveni-screen { width:min(75%,270px); }
+  .triveni-prose table { min-width:540px; }
+}

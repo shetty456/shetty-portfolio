@@ -8,6 +8,7 @@ date_range: May 2025 to Present
 # Triveni — Founder & Product Lead
 
 **Duration:** May 2025 to Present
+**Highlight:** Teacher-led pivot, 259 peak WAU, first paid users
 
 - Lifted Mixpanel next-day quiz completion from 15% to 28% after the switch to teacher-led tournaments.
 - Deprioritized AI Notes after interviews and SQL showed repeat users favoured quizzes; cut the first-quiz path from 6 to 2 steps.

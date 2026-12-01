@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { usePathname } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 
 const navLinks = [
@@ -14,6 +15,8 @@ const navLinks = [
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false)
+  const pathname = usePathname()
+  const sectionHref = (hash: string) => pathname === '/' ? hash : `/${hash}`
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20)
@@ -28,7 +31,7 @@ export default function Header() {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between h-16">
-        <a href="#" className="font-bold text-slate-900 text-lg tracking-tight hover:text-blue-600 transition-colors">
+        <a href={pathname === '/' ? '#' : '/'} className="font-bold text-slate-900 text-lg tracking-tight hover:text-blue-600 transition-colors">
           Sunil Hanamshetty
         </a>
 
@@ -36,7 +39,7 @@ export default function Header() {
           {navLinks.map(link => (
             <a
               key={link.href}
-              href={link.href}
+              href={sectionHref(link.href)}
               className="text-sm text-slate-600 hover:text-blue-600 transition-colors font-medium"
             >
               {link.label}
@@ -49,7 +52,7 @@ export default function Header() {
           size="sm"
           className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-5"
         >
-          <a href="#contact">Contact</a>
+          <a href={sectionHref('#contact')}>Contact</a>
         </Button>
       </div>
     </header>

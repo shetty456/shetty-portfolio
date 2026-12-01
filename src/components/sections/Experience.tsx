@@ -10,6 +10,7 @@ const experiences = [
     role: 'Founder & Product Lead',
     dateRange: 'May 2025 — Present',
     type: 'Founder',
+    headline: 'Teacher-led pivot, 259 peak WAU, first paid users',
     bullets: [
       'Lifted Mixpanel next-day quiz completion from 15% to 28% after the switch to teacher-led tournaments.',
       'Deprioritized AI Notes after interviews and SQL showed repeat users favoured quizzes; cut the first-quiz path from 6 to 2 steps.',
@@ -94,6 +95,7 @@ export default function Experience() {
                   <div>
                     <h3 className="text-xl font-bold text-slate-900">{exp.company}</h3>
                     <p className="text-slate-500 mt-0.5">{exp.role}</p>
+                    {'headline' in exp && <p className="text-sm font-medium text-blue-700 mt-1">{exp.headline}</p>}
                   </div>
                   <div className="flex items-center gap-3">
                     <Badge variant="secondary" className="bg-blue-50 text-blue-700 hover:bg-blue-50">

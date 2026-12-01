@@ -3,6 +3,7 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { ArrowUpRight } from 'lucide-react'
 
 export default function CaseStudies() {
@@ -24,7 +25,46 @@ export default function CaseStudies() {
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+        <div className="mx-auto grid max-w-5xl md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+
+          {/* ── Triveni ─────────────────────────────── */}
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={inView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.5 }}
+            className="h-full"
+          >
+            <Link href="/case-studies/triveni" className="group flex flex-col h-full bg-white rounded-2xl overflow-hidden border border-slate-100 hover:border-slate-200 hover:shadow-lg transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+              <div className="h-56 bg-gradient-to-br from-[#071b53] via-[#0b3b9f] to-[#1466cf] relative overflow-hidden p-6 flex-shrink-0">
+                <div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(circle_at_80%_30%,rgba(147,197,253,0.35),transparent_50%)]" />
+                <div aria-hidden="true" className="absolute -right-3 sm:right-5 top-[-36px] w-28 sm:w-36 rotate-[9deg] rounded-[1.3rem] border-[5px] border-slate-950 bg-slate-950 shadow-2xl overflow-hidden">
+                  <Image src="/case-studies/triveni/quiz-feed.png" alt="" width={887} height={1773} sizes="144px" className="w-full h-auto" />
+                </div>
+                <div className="relative z-10 flex h-full max-w-[65%] flex-col justify-between">
+                  <div>
+                    <p className="text-4xl font-black text-white tracking-tight leading-none">6 → 2</p>
+                    <p className="mt-2 text-[11px] font-semibold uppercase tracking-widest text-blue-100">Steps to first quiz</p>
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    <span className="rounded-full border border-blue-200/30 bg-blue-400/10 px-2.5 py-1 text-xs font-semibold text-blue-100">Founder-led product</span>
+                    <span className="rounded-full bg-white/10 px-2.5 py-1 text-xs font-semibold text-slate-200">EdTech · Growth</span>
+                  </div>
+                </div>
+              </div>
+              <div className="p-6 sm:p-8 flex flex-col flex-1">
+                <div className="flex items-start justify-between gap-4 mb-3">
+                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-blue-600 transition-colors">Triveni — Teacher-led Quizzes</h3>
+                  <ArrowUpRight className="w-5 h-5 text-slate-300 group-hover:text-blue-500 flex-shrink-0 mt-0.5 transition-colors" />
+                </div>
+                <p className="text-slate-500 text-sm leading-relaxed">Returning students disproportionately used quizzes, but half of new users in my funnel review never started one; the path took six steps.</p>
+                <div className="flex-1" />
+                <div className="flex flex-wrap gap-x-4 gap-y-2 text-sm pt-6 border-t border-slate-50 mt-6">
+                  <span><strong className="text-slate-900">370 / 744</strong> <span className="text-slate-500">played again in 7 days</span></span>
+                  <span><strong className="text-slate-900">19 / 32</strong> <span className="text-slate-500">had another creation on or after day 56</span></span>
+                </div>
+              </div>
+            </Link>
+          </motion.div>
 
           {/* ── Plum Personal ──────────────────────── */}
           <motion.div
